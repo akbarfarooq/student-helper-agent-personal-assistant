@@ -1,8 +1,8 @@
-# Student Help Agent
+# Student Helper Agent
 
-A basic interactive student study assistant built with LangChain and the Gemini
-Developer API. It can answer study questions and use a small tool to report
-today's date.
+A LangChain v1 student assistant that uses Gemini, tools, short-term memory, and
+structured output. It can answer questions about course timings, explain AI terms,
+estimate study hours, ask quiz questions, remember a student's name, and create typed study plans.
 
 ## Setup
 
@@ -19,7 +19,7 @@ today's date.
    pip install -r requirements.txt
    ```
 
-3. Copy `.env.example` to `.env` and add your Gemini API key from
+3. Copy `.env.example` to `.env` and add a Gemini API key from
    [Google AI Studio](https://aistudio.google.com/apikey):
 
    ```env
@@ -32,5 +32,13 @@ today's date.
    python agent.py
    ```
 
-Type `exit` or `quit` to end the chat. The conversation history is kept only
-while the program is running.
+## Try It
+
+- `Hi, I'm Ali. When is the LangChain class?`
+- `What is an agent?`
+- `I have 5 topics and 1.5 hours for each. What's the total?`
+- `Quiz me about tools.`
+- `What's my name?`
+- `plan: Plan LangChain basics, 1 hour per topic`
+
+Type `exit` or `quit` to end the chat. Conversation memory lasts until the program stops.
