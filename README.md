@@ -26,11 +26,19 @@ estimate study hours, ask quiz questions, remember a student's name, and create 
    GOOGLE_API_KEY=your_real_api_key
    ```
 
-4. Start the agent:
+4. Start the terminal agent:
 
    ```powershell
    python agent.py
    ```
+
+   Or start the Chainlit browser UI:
+
+   ```powershell
+   chainlit run app.py -w
+   ```
+
+   Open the local URL printed by Chainlit, usually `http://localhost:8000`.
 
 ## Try It
 
